@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(578deg, #7d029f, #3470ba);
+    color: #ffffff;
+    
+}
+.reviews-section {
+    display: flex;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border-radius: 5px;
+    
+}
+.reviews-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #ffffff;
+    margin-bottom: 50px;
+    font-family: cursive;
+}
+.card {
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    height: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 50px;
+}
+.profile {
+    width: 70px;
+    height: 70px;
+    justify-content: center;
+    border-radius: 50%;
+    position: relative;
+    top: -100px;
+    right: -100px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: auto;
+}
+
+.p {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: relative;
+    bottom: -15px;
+    overflow: auto;
+}
+h3 {
+    font-size: 1.5em;
+    margin-top: 3px;
+    color: #000000;
+    position: relative;
+    top: -50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.location {
+    font-size: 0.9em;
+    color: #d716a7;
+    position: relative;
+    top: -40px;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.stars {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -30px;
+    right: -120px;
+    width: 15px;
+    height: 15px;
+}   
+.text {
+    font-size: 0.9em;
+    color: #000000;
+    position: relative;
+    top: -20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.footer {
+    position: relative;
+    text-align: center;
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    margin-top: 5px;
+}
+.love {
+    height: 20px;
+    width: 20px;
+    position: relative;
+    bottom: -5px;
+}
+span {
+    color: white;
+}
+@media (min-width: 320px) {
+    .reviews-container {
+        align-items: center;
+        flex-direction: column;
+        margin-top: 90px;
+        overflow: visible;
+    }
+    .card {
+        align-items: center;
+        width: 80%;
+        height: auto;
+        margin-bottom: 50px;
+    }
+    .profile {
+        justify-content: center;
+        align-items: center;
+
+    }
+    h1{
+        font-size: 1.5em;
+       margin: 0px;
+    }
+    .footer{
+        margin: 0px;
+        position: relative;
+        top: -40px;
+    }
+}

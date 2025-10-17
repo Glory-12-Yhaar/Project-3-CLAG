@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 5%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(578deg, #7d029f, #3470ba);
+    color: #ffffff;
+}
+.reviews-section{
+    width: 90%;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;   
+}
+
+.reviews-container{
+    width: 90%;
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    @media (min-width: 769px){
+        flex-direction: row;
+        gap: 5%;
+     } 
+}
+h1 {
+    font-size: 2em;
+    color: #ffffff;
+    font-family: cursive;
+}
+.card {
+    margin-top: 30%;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 10px;
+    padding: 2%;
+    width: 90%;
+    margin-bottom: 5%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+     @media (min-width: 769px){
+        margin-bottom: 0;
+        margin-top: 5%;
+
+     }
+}
+.profile {
+    width: 25%;
+    height: 100%;
+    justify-content: center;
+    border-radius: 50%;
+    position: relative;
+    top: -11vh;
+    right: -25vw;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+     @media (min-width: 769px){
+        top: -18vh;
+        right: -8vw;
+     }
+}
+h3 {
+    font-size: 1.5em;
+    margin-top: 3px;
+    color: #000000;
+    position: relative;
+    top: -5vh;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    @media (min-width: 769px){
+        top: -9vh;
+    }
+}
+.location {
+    font-size: 1em;
+    color: #d716a7;
+    position: relative;
+    top: -5vh;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    @media (min-width: 769px){
+        top: -8vh;
+    }
+}
+.stars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: -4vh;
+   @media (min-width: 769px){
+        top: -6vh;
+    } 
+}   
+.stars img{
+    width: 3vw;
+    @media (min-width: 769px){
+        width: 2vw;
+    }
+}
+.text {
+    font-size: 1em;
+    color: #000000;
+    position: relative;
+    top: -3vh;
+    font-family: 'Times New Roman', Times, serif;
+}
